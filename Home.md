@@ -1,7 +1,7 @@
 ## Welcome to the LetMeTravel wiki!
 #### Database
-* Stations
-* Connections
+* Traject
 * Stops
-* Tickets
-* Seats
+* Stations
+* Transport
+* Ticket
